@@ -1,16 +1,15 @@
-## Hi there 👋
+# Ришат Ишмуратов
 
-<!--
-**wellanx/wellanx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Студент Центрального университета. Изучаю программирование и интересуюсь бизнес-анализом: хочу понимать, как устроена разработка и как превращать идеи в понятные требования.
 
-Here are some ideas to get you started:
+### Сейчас изучаю
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+`Python` · разработка программ · бизнес-анализ
+
+### Проекты
+
+**[Stock Market](https://github.com/wellanx/stock_market)** — учебный симулятор фондового рынка с консольным интерфейсом. Покупка акций, котировки и портфель на Python.
+
+---
+
+Здесь я собираю учебные проекты и эксперименты по мере обучения.
