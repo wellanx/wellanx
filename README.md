@@ -8,7 +8,9 @@
 
 ### Проекты
 
-**[Stock Market](https://github.com/wellanx/stock_market)** — учебный симулятор фондового рынка с консольным интерфейсом. Покупка акций, котировки и портфель на Python.
+**[Ищу тебя ЦУ](https://github.com/wellanx/lookforyou)** — Telegram-бот на Go для приёма и модерации публикаций.
+
+**[Stock Market](https://github.com/wellanx/stock_market)** — учебный симулятор фондового рынка с консольным интерфейсом на Python.
 
 ---
 
